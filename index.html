@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Meu Super Dia ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌈 O Meu Super Dia 🌈</h1>
+      <p id="quote">Hoje vai correr tudo bem! 💪</p>
+    </header>
+
+    <main>
+      <section class="week">
+        <h2>Hoje é: <span id="weekday"></span></h2>
+      </section>
+
+      <section class="add-task">
+        <h2>➕ Adicionar nova tarefa</h2>
+        <input id="newTaskText" type="text" placeholder="Escreve a tarefa..." />
+        <button id="addTaskBtn">Adicionar</button>
+      </section>
+
+      <section class="tasks">
+        <h2>📝 Tarefas da Semana</h2>
+        <ul id="task-list"></ul>
+      </section>
+
+      <section class="score">
+        <h2>🌟 Total de estrelas: <span id="score">0</span></h2>
+        <button id="resetWeekBtn">♻️ Nova semana</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>✨ Um passinho de cada vez ✨</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
